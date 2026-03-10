@@ -1,0 +1,7 @@
+{
+  "name": "Remix: homini",
+  "description": "Funky home accessories to brighten up your home in Da Nang.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
